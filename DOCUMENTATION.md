@@ -7,7 +7,6 @@ idy
 Generates a random id and potentially unique.
 
 #### Params
-
 - **Number** `length`: The id length (default: 10).
 
 #### Return
