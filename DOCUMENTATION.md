@@ -2,9 +2,9 @@
 
 You can see below the API reference of this module.
 
-### `Idy(length)`
-idy
-Generates a random id and potentially unique.
+### `Idy(length)` <sup><small><kbd>function</kbd></small></sup>
+
+idy Generates a random id and potentially unique.
 
 #### Params
 - **Number** `length`: The id length (default: 10).

@@ -35,9 +35,9 @@ console.log(Idy(20));
 
 ## :memo: Documentation
 
-### `Idy(length)`
-idy
-Generates a random id and potentially unique.
+### `Idy(length)` <sup><small><kbd>function</kbd></small></sup>
+
+idy Generates a random id and potentially unique.
 
 #### Params
 - **Number** `length`: The id length (default: 10).
